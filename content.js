@@ -19,9 +19,9 @@ window.ADVENT = {
     greeting: "Zehrammm,",
     text:
       "Bu takvimi hazırlarken bütün fotoğraflarımıza uzun uzun baktım. Hepsinde aynı şey saklı... Yanında olduğum her an, hayatımın en güzel anı.\n\n" +
-      "Gülüşün evim oldu, sarılışın en sıcak yorgan.  Dünyanın neresinde olursam olayım, senin yanın benim için hep aynı yer... Yuvam.\n\n" +
-      "Iyi ki yanimdasin, iyi ki hayatimdasin, iyi ki varsin... Seni her gün, bir önceki günden daha çok seviyorum.\n\n" +
-      "Elimi tut ve birlikte yeni yila baslayalim ❤",
+      "Gülüşün, dokunuşun, nefesin evim oldu; o yüzden her bir fotoğraf evlerin arkasında gizli. Dünyanın neresinde olursam olayım, senin yanın benim için hep aynı yer... Yuvam.\n\n" +
+      "İyi ki yanımdasın, iyi ki hayatımdasın, iyi ki varsın... Seni her gün, bir önceki günden daha çok seviyorum.\n\n" +
+      "Elimi tut ve birlikte yeni yıla başlayalım ❤",
     closing: "Sonsuza dek,",
     button: "Takvimimizi aç ❤",
   },
@@ -39,25 +39,25 @@ window.ADVENT = {
     2:  { photo: "photos/day02.jpg", title: "🌿", note: "Yeni başlayacak bir hikâyenin ilk fotoğrafı... Tabii sen hiç farkında değilsin :))" },
     3:  { photo: "photos/day03.jpg", title: "Üç :0", note: "Hayatımı değiştiren kadın ve meşhur gözleme" },
     4:  { photo: "photos/day04.jpg", title: "Sürpriz kutu 📦", note: "Hayat bazen bir kutu Zehra'dır. Sana neler getireceğini bilemezsin." },
-    5:  { photo: "photos/day05.jpg", title: "Büyük Burun ve Küçük burun🤍", note: "Benim düzgün çıktığım ender fotoğraflardan biri" },
+    5:  { photo: "photos/day05.jpg", title: "Büyük burun ve küçük burun 🤍", note: "Benim düzgün çıktığım ender fotoğraflardan biri" },
     6:  { photo: "photos/day06.jpg", title: "Gün batımı yürüyüşü 🌅", note: "Birlikte attığımız her küçük kahkaha için teşekkür ederim." },
     7:  { photo: "photos/day07.jpg", title: "Achtungg! 🫡", note: "Minik diktatörüm" },
-    8:  { photo: "photos/day08.jpg", title: "Yunanik'de akşam 🌊", note: "Manzarana yakışmaktan çok mutluyum." },
-    9:  { photo: "photos/day09.jpg", title: "Kumsal Deniz Sen Ben 🏖️", note: "Bugün birazcık otistik atak geçirelim." },
+    8:  { photo: "photos/day08.jpg", title: "Yunanik'te akşam 🌊", note: "Manzarana yakışmaktan çok mutluyum." },
+    9:  { photo: "photos/day09.jpg", title: "Kumsal, deniz, sen ve ben 🏖️", note: "Bugün birazcık otistik atak geçirelim." },
     10: { photo: "photos/day10.jpg", title: "SOKRATESSS 🌳", note: "Sokrates'i ararken birbirimizi bulduk." },
     11: { photo: "photos/day11.jpg", title: "Gece yarısı yapbozu 🧩", note: "Şu asalete, şu endama bak hele hele!" },
     12: { photo: "photos/day12.jpg", title: "Mum ışığında rakı 🕯️", note: "Heyecan ve telaşla hazırlanmış rakı masamız" },
-    13: { photo: "photos/day13.jpg", title: "How I meet your mother fotosu ✨", note: "Şanslı sayı 13, çünkü seni bulduğum için çok şanslıyım." },
+    13: { photo: "photos/day13.jpg", title: "How I Met Your Mother fotosu ✨", note: "Şanslı sayı 13, çünkü seni bulduğum için çok şanslıyım." },
     14: { photo: "photos/day14.jpg", title: "🚌", note: "Şimdiii iki haftalık anılar ve biriktirecek koca bir ömür." },
-    15: { photo: "photos/day15.jpg", title: "💕", note: "İlmek ilmek işlemiş gibisin.." },
+    15: { photo: "photos/day15.jpg", title: "💕", note: "İlmek ilmek işlenmiş gibisin..." },
     16: { photo: "photos/day16.jpg", title: "Goril ve güzel 🦍", note: "Güzel ve Çirkin" },
     17: { photo: "photos/day17.jpg", title: "Kurabiye evimiz 🍪", note: "Seninle her zaman gurur duyuyorum." },
     18: { photo: "photos/day18.jpg", title: "Sıcacık çay molası ☕", note: "Seni ısıtan çay, benim içimi ısıtan sen." },
-    19: { photo: "photos/day19.jpg", title: "Zehra Van Gogh🌸", note: "Sen benim ilhamımsın." },
+    19: { photo: "photos/day19.jpg", title: "Zehra van Gogh 🌸", note: "Sen benim ilhamımsın." },
     20: { photo: "photos/day20.jpg", title: "Akşam yemeği randevusu 🍽️", note: "Yine bir gün, yine akustik." },
     21: { photo: "photos/day21.jpg", title: "🌻", note: "Bütün çiçekler senin sayende açar." },
     22: { photo: "photos/day22.jpg", title: "🥐", note: "İştahımız sevgimiz kadar." },
-    23: { photo: "photos/day23.jpg", title: "Balkon keyfisi ☀️", note: "Seninle geçen her günüm bir " },
+    23: { photo: "photos/day23.jpg", title: "Balkon keyfi ☀️", note: "Seninle geçen her günüm bir bayram." },
     24: { photo: "photos/day24.jpg", title: "Noel Arifesi ✨", note: "Sana tapıyorummmm." },
     25: { photo: "photos/day25.jpg", title: "Mutlu Noeller! 🎄", note: "Mutlu Noeller, sevgilim.\nİsteyebileceğim en güzel hediye sensin." }
   }
