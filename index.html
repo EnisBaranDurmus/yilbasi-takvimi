@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sıcacık Yılbaşı Takvimimiz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="snow back" aria-hidden="true"></div>
+
+  <ul class="lights" aria-hidden="true"></ul>
+
+  <main>
+    <header>
+      <h1 id="title">Sıcacık Yılbaşı Takvimimiz</h1>
+      <div class="subtitle" id="subtitle"></div>
+      <div class="header-row">
+        <div class="countdown" id="countdown"></div>
+        <button class="shuffle-btn letter-btn" id="letterBtn" type="button" title="Mektubu tekrar oku" aria-label="Mektubu tekrar oku">
+          <span class="env-ico" aria-hidden="true">💌</span><span>mektup</span>
+        </button>
+        <button class="shuffle-btn" id="shuffleBtn" type="button" title="Evleri karıştır" aria-label="Evleri karıştır">
+          <svg class="acorn" viewBox="0 0 32 36" aria-hidden="true">
+            <ellipse cx="16" cy="22" rx="10" ry="12" fill="#b9733a"/>
+            <ellipse cx="12.5" cy="20" rx="3" ry="6" fill="#d99a5c" opacity=".7"/>
+            <path d="M3 15 Q16 2 29 15 Q16 19 3 15 Z" fill="#6b4433"/>
+            <path d="M7 12 L25 12 M9 9.5 L23 9.5" stroke="#8a5c45" stroke-width="1.2" stroke-linecap="round"/>
+            <path d="M16 6 Q17 2 20 1" stroke="#6b4433" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+          </svg>
+          <span>karıştır</span>
+        </button>
+      </div>
+    </header>
+
+    <section class="calendar" id="calendar" aria-label="Takvim evleri">
+      <!-- Christmas corner decorations -->
+      <div class="deco deco-tl" aria-hidden="true">
+        <svg viewBox="0 0 130 110">
+          <defs>
+            <path id="leaf" d="M0 0 Q8 -9 16 -5 Q21 -13 29 -7 Q37 -13 43 -4 Q50 -8 56 1 Q47 9 41 7 Q35 15 27 9 Q19 15 13 8 Q5 10 0 0 Z"/>
+          </defs>
+          <g fill="#2f6b4f" stroke="#1f4a36" stroke-width="1.5">
+            <use href="#leaf" transform="translate(50 52) rotate(-150)"/>
+            <use href="#leaf" transform="translate(52 50) rotate(-60)"/>
+            <use href="#leaf" transform="translate(56 56) rotate(20)"/>
+            <use href="#leaf" transform="translate(52 58) rotate(105)"/>
+          </g>
+          <g fill="none" stroke="#5f9a6e" stroke-width="1.2" opacity=".8">
+            <path d="M50 52 L10 30"/><path d="M52 50 L78 4"/><path d="M56 56 L108 75"/><path d="M52 58 L38 108"/>
+          </g>
+          <g class="berries">
+            <circle cx="50" cy="56" r="8" fill="#c0303b"/><circle cx="62" cy="50" r="7" fill="#d23a45"/><circle cx="59" cy="63" r="7" fill="#b02634"/>
+            <circle cx="47" cy="53" r="2.4" fill="#fff" opacity=".7"/><circle cx="59.5" cy="47.5" r="2" fill="#fff" opacity=".7"/><circle cx="57" cy="60.5" r="2" fill="#fff" opacity=".7"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="deco deco-tr" aria-hidden="true">
+        <svg viewBox="0 0 120 150">
+          <g class="swing s1">
+            <path d="M40 0 L40 58" stroke="#f3d9a4" stroke-width="1.6"/>
+            <rect x="33" y="54" width="14" height="9" rx="2" fill="#d9b25c"/>
+            <circle cx="40" cy="82" r="21" fill="#b8323f"/>
+            <path d="M20 78 Q40 70 60 78 M19 88 Q40 96 61 88" stroke="#f3d9a4" stroke-width="3" fill="none"/>
+            <circle cx="40" cy="83" r="3" fill="#f3d9a4"/><circle cx="30" cy="83" r="2" fill="#f3d9a4"/><circle cx="50" cy="83" r="2" fill="#f3d9a4"/>
+            <ellipse cx="32" cy="72" rx="5" ry="8" fill="#fff" opacity=".35" transform="rotate(30 32 72)"/>
+          </g>
+          <g class="swing s2">
+            <path d="M82 0 L82 88" stroke="#f3d9a4" stroke-width="1.6"/>
+            <rect x="76" y="84" width="12" height="8" rx="2" fill="#d9b25c"/>
+            <circle cx="82" cy="108" r="17" fill="#d9a13a"/>
+            <path d="M82 94 L85 104 L95 104 L87 110 L90 120 L82 114 L74 120 L77 110 L69 104 L79 104 Z" fill="#fff3c4"/>
+            <ellipse cx="75" cy="100" rx="4" ry="6" fill="#fff" opacity=".4" transform="rotate(30 75 100)"/>
+          </g>
+          <g transform="translate(61 6)">
+            <path d="M0 0 C-14 -12 -26 -2 -16 6 C-10 10 -4 6 0 0 C4 6 10 10 16 6 C26 -2 14 -12 0 0 Z" fill="#b8323f"/>
+            <path d="M0 0 L-9 18 M0 0 L9 18" stroke="#b8323f" stroke-width="5" stroke-linecap="round"/>
+            <circle r="4.5" fill="#922b36"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="deco deco-bl" aria-hidden="true">
+        <svg viewBox="0 0 130 110">
+          <rect x="6" y="44" width="70" height="62" rx="5" fill="#b8323f"/>
+          <rect x="2" y="36" width="78" height="14" rx="4" fill="#c94452"/>
+          <rect x="36" y="36" width="10" height="70" fill="#f2c14e"/>
+          <rect x="6" y="66" width="70" height="9" fill="#f2c14e"/>
+          <path d="M41 36 C26 16 14 26 24 34 C30 38 36 37 41 36 C46 37 52 38 58 34 C68 26 56 16 41 36 Z" fill="#f2c14e" stroke="#d9a13a" stroke-width="1.5"/>
+          <rect x="78" y="66" width="46" height="40" rx="4" fill="#2f6b4f"/>
+          <rect x="75" y="60" width="52" height="10" rx="3" fill="#3a7d5d"/>
+          <rect x="96" y="60" width="8" height="46" fill="#fbf1e1"/>
+          <circle cx="100" cy="58" r="6" fill="#fbf1e1"/>
+          <g fill="#fff" opacity=".35"><circle cx="16" cy="56" r="2"/><circle cx="60" cy="92" r="2"/><circle cx="20" cy="94" r="2"/><circle cx="88" cy="96" r="1.6"/><circle cx="116" cy="80" r="1.6"/></g>
+        </svg>
+      </div>
+
+      <div class="deco deco-br" aria-hidden="true">
+        <svg viewBox="0 0 120 120">
+          <g transform="rotate(-14 60 60)">
+            <path d="M48 112 L48 38 Q48 14 68 14 Q88 14 88 34" fill="none" stroke="#fff8ee" stroke-width="11" stroke-linecap="round"/>
+            <path d="M48 112 L48 38 Q48 14 68 14 Q88 14 88 34" fill="none" stroke="#c0303b" stroke-width="11" stroke-dasharray="7 8" stroke-linecap="butt"/>
+          </g>
+          <g transform="rotate(16 60 60)">
+            <path d="M72 116 L72 46 Q72 24 54 24 Q36 24 36 42" fill="none" stroke="#fff8ee" stroke-width="10" stroke-linecap="round"/>
+            <path d="M72 116 L72 46 Q72 24 54 24 Q36 24 36 42" fill="none" stroke="#2f6b4f" stroke-width="10" stroke-dasharray="6 8" stroke-linecap="butt"/>
+          </g>
+          <g transform="translate(60 84)">
+            <path d="M0 0 C-14 -12 -26 -2 -16 6 C-10 10 -4 6 0 0 C4 6 10 10 16 6 C26 -2 14 -12 0 0 Z" fill="#d9a13a"/>
+            <path d="M0 0 L-8 18 M0 0 L8 18" stroke="#d9a13a" stroke-width="5" stroke-linecap="round"/>
+            <circle r="4.5" fill="#b8822c"/>
+          </g>
+        </svg>
+      </div>
+
+      <!-- a squirrel running away with an acorn, a frog chasing it -->
+      <div class="runner squirrel" aria-hidden="true">
+        <svg viewBox="0 0 84 64">
+          <g class="tail">
+            <path d="M26 46 C6 50 -2 30 5 17 C12 4 32 2 34 15 C35 24 27 28 23 23 C27 33 32 41 26 46 Z" fill="#c4692f"/>
+            <path d="M22 40 C10 40 6 28 11 20 C15 13 25 12 27 18" fill="none" stroke="#e39a5c" stroke-width="4" stroke-linecap="round"/>
+          </g>
+          <ellipse class="leg back" cx="30" cy="55" rx="8" ry="4.5" fill="#b85f2a"/>
+          <ellipse cx="40" cy="45" rx="17" ry="12" fill="#d9843f"/>
+          <ellipse cx="47" cy="48" rx="8" ry="7" fill="#f6dcb8"/>
+          <ellipse class="leg front" cx="50" cy="56" rx="6" ry="4" fill="#b85f2a"/>
+          <path d="M52 23 L54 11 L60 22 Z" fill="#c4692f"/>
+          <path d="M54 21 L55 15 L58 21 Z" fill="#f2b8a0"/>
+          <circle cx="57" cy="32" r="11" fill="#d9843f"/>
+          <path d="M46 38 Q54 44 64 39" stroke="#b8323f" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+          <path d="M50 41 L47 50" stroke="#b8323f" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="61" cy="29.5" r="2.4" fill="#1d1d1d"/><circle cx="61.8" cy="28.7" r=".8" fill="#fff"/>
+          <circle cx="68" cy="33" r="1.8" fill="#5a2e1a"/>
+          <circle cx="60" cy="36" r="2.8" fill="#f4a3a3" opacity=".8"/>
+          <g transform="translate(66 44)">
+            <ellipse cx="0" cy="4" rx="5" ry="6" fill="#a8652e"/>
+            <path d="M-6 0 Q0 -5 6 0 Q0 2 -6 0 Z" fill="#6b4433"/>
+            <path d="M0 -3 L1 -6" stroke="#6b4433" stroke-width="1.5" stroke-linecap="round"/>
+          </g>
+        </svg>
+      </div>
+      <div class="runner frog" aria-hidden="true">
+        <svg viewBox="0 0 72 58">
+          <ellipse cx="18" cy="46" rx="15" ry="8" fill="#5a9e47"/>
+          <ellipse cx="34" cy="38" rx="23" ry="16" fill="#6fbf57"/>
+          <ellipse cx="41" cy="45" rx="12" ry="8" fill="#e4f3c7"/>
+          <circle cx="40" cy="22" r="8.5" fill="#6fbf57"/><circle cx="55" cy="24" r="8.5" fill="#6fbf57"/>
+          <g class="eyes">
+            <circle cx="41" cy="21" r="5.5" fill="#fff"/><circle cx="56" cy="23" r="5.5" fill="#fff"/>
+            <circle cx="43" cy="21" r="2.8" fill="#1d1d1d"/><circle cx="58" cy="23" r="2.8" fill="#1d1d1d"/>
+          </g>
+          <path d="M44 35 Q53 40 62 32" stroke="#2d5a25" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+          <circle cx="46" cy="31" r="3" fill="#f4a3a3" opacity=".8"/>
+          <ellipse cx="54" cy="52" rx="8" ry="4" fill="#5a9e47"/>
+          <path d="M33 16 Q42 2 52 14 Z" fill="#b8323f"/>
+          <circle cx="44" cy="5" r="3.5" fill="#fff6e8"/>
+          <rect x="31" y="13" width="23" height="5" rx="2.5" fill="#fff6e8" transform="rotate(8 42 15)"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="friends" aria-label="Küçük dostlarımız">
+      <div class="scene-caption" id="sceneCaption"></div>
+      <div class="stage" id="stage"></div>
+    </section>
+
+    <footer>bolca ❤ ve sıcak çikolatayla yapıldı</footer>
+  </main>
+
+  <div class="snow front" aria-hidden="true"></div>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="mDay">
+      <div class="peek" id="mPeek" aria-hidden="true"></div>
+      <button class="close" id="mClose" aria-label="Kapat">×</button>
+      <div class="modal-day" id="mDay"></div>
+
+      <div class="polaroid" id="mPolaroid" tabindex="0" role="button" aria-label="Fotoğrafı büyüt">
+        <div class="tape" aria-hidden="true"></div>
+        <img id="mPhoto" alt="" />
+        <div class="placeholder" id="mPlaceholder" hidden>
+          <div>
+            <div class="ph-icon">📷</div>
+            <div>Bu gün için henüz fotoğraf yok</div>
+            <small><code id="mPhName"></code> ekle</small>
+          </div>
+        </div>
+        <div class="polaroid-caption" id="mTitle"></div>
+      </div>
+
+      <div class="note">
+        <p id="mNote"></p>
+        <div class="sign" id="mSign"></div>
+      </div>
+
+      <div class="nav">
+        <button id="mPrev">‹ önceki gün</button>
+        <button id="mNext">sonraki gün ›</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- love letter shown on her first visit -->
+  <div class="letter-overlay" id="letterOverlay" hidden>
+    <div class="letter-hearts" aria-hidden="true"></div>
+    <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Mektubu aç">
+      <div class="env-back"></div>
+      <article class="letter" id="letter" role="dialog" aria-modal="true" aria-labelledby="letterGreeting">
+        <h2 id="letterGreeting"></h2>
+        <div class="letter-text" id="letterText"></div>
+        <p class="letter-closing"><span id="letterClosing"></span><br /><b id="letterName"></b></p>
+        <button class="letter-go" id="letterGo" type="button"></button>
+      </article>
+      <div class="env-front"></div>
+      <div class="env-flap"></div>
+      <div class="env-seal" aria-hidden="true">❤</div>
+      <div class="env-hint" id="envHint">💌 sana bir mektup var… dokun</div>
+    </div>
+  </div>
+
+  <!-- full-screen photo view, opened by clicking the polaroid -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="close lb-close" id="lbClose" aria-label="Kapat">×</button>
+    <figure class="lb-frame">
+      <img id="lbPhoto" alt="" />
+      <figcaption id="lbCaption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
