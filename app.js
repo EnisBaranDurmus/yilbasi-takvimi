@@ -31,8 +31,15 @@
   const viewable = (d) => d >= START && d <= TOTAL && status(d) !== 'future';
 
   const KEY = 'cosy-advent-opened-' + YEAR;
-  const opened = new Set(JSON.parse(localStorage.getItem(KEY) || '[]'));
-  const remember = (d) => { opened.add(d); localStorage.setItem(KEY, JSON.stringify([...opened])); };
+  // some phone browsers block saved data (cookies off, strict privacy modes) — never let that stop the page
+  const store = {
+    get(k) { try { return window.localStorage.getItem(k); } catch (e) { return null; } },
+    set(k, v) { try { window.localStorage.setItem(k, v); } catch (e) { /* not saved, page still works */ } },
+  };
+  const opened = new Set((() => {
+    try { const a = JSON.parse(store.get(KEY) || '[]'); return Array.isArray(a) ? a.map(Number) : []; } catch (e) { return []; }
+  })());
+  const remember = (d) => { opened.add(d); store.set(KEY, JSON.stringify([...opened])); };
   // every house starts closed; once she opens one (today or an earlier day) it stays open
   const isOpen = (d) => status(d) !== 'future' && opened.has(d);
 
@@ -744,14 +751,11 @@
     requestAnimationFrame(frame);
   }
 
-  buildLights();
-  buildSnow();
-  buildHeader();
-  buildCalendar();
-  buildFriends();
-  greet();
-  chase();
-  $('#shuffleBtn').addEventListener('click', shuffleHouses);
+  // build each part on its own, so one failing piece can't leave the whole page empty
+  [buildLights, buildSnow, buildHeader, buildCalendar, buildFriends, greet, chase,
+    () => $('#shuffleBtn').addEventListener('click', shuffleHouses)].forEach((step) => {
+    try { step(); } catch (e) { showPageError(e); }
+  });
 
   /* ---- love letter: shown on her first visit, the 💌 button brings it back ---- */
   const LETTER_KEY = 'cosy-advent-letter-read';
@@ -809,7 +813,7 @@
   function closeLetter() {
     const ov = $('#letterOverlay');
     ov.classList.add('closing');
-    try { localStorage.setItem(LETTER_KEY, '1'); } catch (e) {}
+    store.set(LETTER_KEY, '1');
     setTimeout(() => { ov.hidden = true; document.body.classList.remove('noscroll'); }, 650);
   }
   $('#envelope').addEventListener('click', openEnvelope);
@@ -819,6 +823,6 @@
   $('#letterGo').addEventListener('click', (ev) => { ev.stopPropagation(); closeLetter(); });
   $('#letterBtn').addEventListener('click', showLetter);
   let seen = false;
-  try { seen = localStorage.getItem(LETTER_KEY) === '1'; } catch (e) {}
+  seen = store.get(LETTER_KEY) === '1';
   if (!seen || (CFG.allowDatePreview && new URLSearchParams(location.search).has('letter'))) showLetter();
 })();

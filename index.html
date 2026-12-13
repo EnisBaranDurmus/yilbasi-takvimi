@@ -231,6 +231,21 @@
     </figure>
   </div>
 
+  <script>
+    // if something breaks on a phone, show a small note instead of an empty page
+    window.showPageError = function (e) {
+      try {
+        var box = document.getElementById('errbox');
+        if (!box) {
+          box = document.createElement('div'); box.id = 'errbox';
+          box.style.cssText = 'position:fixed;left:8px;right:8px;bottom:8px;z-index:9999;padding:8px 10px;border-radius:8px;background:#fff3e6;color:#7a1f2b;font:12px/1.4 sans-serif;white-space:pre-wrap';
+          document.body.appendChild(box);
+        }
+        box.textContent += 'Hata: ' + ((e && (e.message || e.reason && e.reason.message)) || e) + '\n';
+      } catch (x) {}
+    };
+    window.addEventListener('error', function (ev) { showPageError(ev.error || ev.message); });
+  </script>
   <script src="content.js"></script>
   <script src="app.js"></script>
 </body>
