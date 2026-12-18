@@ -789,3 +789,7 @@ footer {
 }
 .song-link:hover, .song-link:focus-visible { background: rgba(29, 185, 84, .12); outline: none; }
 @keyframes songpulse { 0% { box-shadow: 0 0 0 0 rgba(29, 185, 84, .55); } 70%, 100% { box-shadow: 0 0 0 9px rgba(29, 185, 84, 0); } }
+.song-link.yt { border-bottom-color: rgba(230, 33, 23, .55); }
+.song-link.yt::before { content: '▶'; font-size: 10px; padding-left: 2px; background: #e62117; animation-name: songpulse-yt; }
+.song-link.yt:hover, .song-link.yt:focus-visible { background: rgba(230, 33, 23, .1); }
+@keyframes songpulse-yt { 0% { box-shadow: 0 0 0 0 rgba(230, 33, 23, .5); } 70%, 100% { box-shadow: 0 0 0 9px rgba(230, 33, 23, 0); } }

@@ -48,7 +48,7 @@
     return {
       photo: e.photo || `photos/day${pad(d)}.jpg`,
       title: e.title || '',
-      song: /^https:\/\/open\.spotify\.com\//.test(e.song || '') ? e.song : '',
+      song: /^https:\/\/(open\.spotify\.com|youtu\.be|(www\.|music\.)?youtube\.com)\//.test(e.song || '') ? e.song : '',
       note: e.note || 'Yeni bir gün, seni sevmek için yeni bir sebep. ❤',
     };
   }
@@ -542,11 +542,12 @@
     cap.textContent = '';
     if (e.song) {                      // the caption becomes a link to this day's song on Spotify
       const a = document.createElement('a');
-      a.className = 'song-link';
+      const yt = /youtu/.test(e.song);
+      a.className = 'song-link' + (yt ? ' yt' : '');
       a.href = e.song;
       a.target = '_blank';
       a.rel = 'noopener';
-      a.title = "Bugünün şarkısını Spotify'da dinle";
+      a.title = yt ? "Bugünün şarkısını YouTube'da dinle" : "Bugünün şarkısını Spotify'da dinle";
       a.textContent = titleText;
       a.addEventListener('click', (ev) => ev.stopPropagation());   // don't open the big photo
       cap.appendChild(a);
