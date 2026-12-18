@@ -48,6 +48,7 @@
     return {
       photo: e.photo || `photos/day${pad(d)}.jpg`,
       title: e.title || '',
+      song: /^https:\/\/open\.spotify\.com\//.test(e.song || '') ? e.song : '',
       note: e.note || 'Yeni bir gün, seni sevmek için yeni bir sebep. ❤',
     };
   }
@@ -535,8 +536,23 @@
     img.src = e.photo;
     img.alt = `${d} Aralık fotoğrafımız`;
 
-    $('#mTitle').textContent = e.title ||
+    const titleText = e.title ||
       new Date(YEAR, 11, d).toLocaleDateString(CFG.locale || 'tr-TR', { weekday: 'long', day: 'numeric', month: 'long' });
+    const cap = $('#mTitle');
+    cap.textContent = '';
+    if (e.song) {                      // the caption becomes a link to this day's song on Spotify
+      const a = document.createElement('a');
+      a.className = 'song-link';
+      a.href = e.song;
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.title = "Bugünün şarkısını Spotify'da dinle";
+      a.textContent = titleText;
+      a.addEventListener('click', (ev) => ev.stopPropagation());   // don't open the big photo
+      cap.appendChild(a);
+    } else {
+      cap.textContent = titleText;
+    }
     $('#mNote').textContent = e.note;
     $('#mSign').textContent = `— ${CFG.signature || 'sevgiyle'}${CFG.myName ? ', ' + CFG.myName : ''}`;
     $('#mPeek').innerHTML = CHARS[CHAR_KEYS[d % 3]].svg;
@@ -593,7 +609,7 @@
     pol.focus({ preventScroll: true });
   }
   pol.addEventListener('click', openLightbox);
-  pol.addEventListener('keydown', (ev) => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); openLightbox(); } });
+  pol.addEventListener('keydown', (ev) => { if (ev.target !== pol) return; if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); openLightbox(); } });
   lb.addEventListener('click', closeLightbox);
   modal.addEventListener('click', (ev) => { if (ev.target === modal) closeModal(); });
   $('#mPrev').addEventListener('click', () => openModal(current - 1));
